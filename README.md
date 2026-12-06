@@ -14,7 +14,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=C084FC&center=true&vCenter=true&width=760&lines=%E3%81%8A%E3%81%8B%E3%81%88%E3%82%8A%E3%81%AA%E3%81%95%E3%81%84%E3%80%82%E3%81%8A%E7%96%B2%E3%82%8C%E6%A7%98%E2%99%A1;%E3%81%94%E9%A3%AF%E3%81%AB%E3%81%99%E3%82%8B%3F;%E3%81%8A%E9%A2%A8%E5%91%82%E3%81%AB%E3%81%99%E3%82%8B%3F;%E3%81%9D%E3%82%8C%E3%81%A8%E3%82%82%E2%80%A6;%E7%A7%81%E3%81%AB%E3%81%99%E3%82%8B%3F%E2%99%A1"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=C084FC&center=true&vCenter=true&width=760&lines=Bem-vindo+de+volta.+Estava+com+saudades+%E2%99%A1;Quer+comer+alguma+coisa%3F;Quer+tomar+um+banho%3F;Ou+ent%C3%A3o%E2%80%A6;Prefere+a+mim%3F+%E2%99%A1"
     alt="Typing SVG"
   />
 </p>

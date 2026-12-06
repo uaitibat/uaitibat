@@ -28,9 +28,9 @@
 **tipo:** `macio / 1% dev`  
 **natureza:** `preguiçoso/chato`  
 **habilidade:** `transformar ideias em projetos`  
-**foco:** `automacao, web, linux, terminal`  
-**aprendendo:** `rust, node.js, python, git`  
-**fraqueza:** `gótica rabuda`
+**foco:** `automacao, arm32, linux, terminal`  
+**aprendendo:** `C#, C++, git`  
+**fraqueza:** `boas curvas`
 
 ---
 

@@ -47,7 +47,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-020617?style=for-the-badge&logo=linux&logoColor=e5e7eb" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-7f1d1d?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Windows_10_Mobile-020617?style=for-the-badge&logo=windows&logoColor=0078D6" alt="Windows 10 Mobile" />
   <img src="https://img.shields.io/badge/ARM32-020617?style=for-the-badge" alt="ARM32" />
   <img src="https://img.shields.io/badge/Lua-020617?style=for-the-badge&logo=lua&logoColor=2C2D72" alt="Lua" /> 

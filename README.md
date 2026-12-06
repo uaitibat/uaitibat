@@ -2,7 +2,7 @@
 <p align="center">
   <img
     width="100%"
-    src="https://i.pinimg.com/736x/0f/15/71/0f1571eb125e8a1710870020730a482d.jpg"
+    src="https://i.pinimg.com/originals/e5/19/d9/e519d9bd4af53de36e9f0e96b1632c12.gif"
     alt="Darkrai header"
   />
 </p>

@@ -38,7 +38,7 @@
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=git,cs,cpp,lua,powershell,bash,neovim&theme=dark&perline=9"
+    src="https://skillicons.dev/icons?i=git,cs,cpp,lua,powershell,neovim&theme=dark&perline=9"
     alt="Tools icons"
   />
 </p>
